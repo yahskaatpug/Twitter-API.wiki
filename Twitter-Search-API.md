@@ -3,3 +3,6 @@ Use Twitter Search/Streaming API to fetch and store the target tweets with metad
  date-time etc ) for a recent high traffic event and create a MVP.
 
 # Table Of Contents
+1. API 1:
+   * Trigger search/stream 
+ 
